@@ -1,15 +1,14 @@
 ---
 source-git-commit: 4f81f755789613222a66bed2961117604ae19e62
 workflow-type: tm+mt
-source-wordcount: '681'
+source-wordcount: '698'
 ht-degree: 0%
-
 ---
 # Directrices para contribuir a la documentación de recursos para desarrolladores de Dynamic Media de Adobe
 
 ## Filosofía de documentación
 
-El Adobe sabe que los usuarios de Dynamic Media de Adobe están trabajando en entornos altamente competitivos, esforzándose por crear experiencias digitales que los diferencien de su competencia. Por lo tanto, es vital que cuando Adobe ofrece nuevas herramientas avanzadas, estas se complementen con una documentación precisa y clara que permita al cliente aprovechar inmediatamente su inversión en Dynamic Media y maximizar el retorno de la inversión.
+Adobe sabe que los usuarios de Dynamic Media de Adobe están trabajando en entornos altamente competitivos, esforzándose por crear experiencias digitales que los diferencien de su competencia. Por lo tanto, es vital que cuando Adobe ofrece nuevas herramientas avanzadas, estas se complementen con una documentación precisa y clara que permita al cliente aprovechar inmediatamente su inversión en Dynamic Media y maximizar el retorno de la inversión.
 
 El objetivo de la documentación es poner la documentación actualizada en manos de los usuarios lo antes posible. Por lo tanto, damos prioridad a la documentación precisa y útil y nos esforzamos por actualizarla y mejorarla continuamente.
 
@@ -35,15 +34,15 @@ Las excepciones a esta regla se aplican a las notas de la versión, donde los pr
 
 ### Las contribuciones a la documentación no sirven para responder preguntas técnicas.
 
-Cualquier idea que tenga para mejorar la documentación de es bienvenida como contribución. Sin embargo, los comentarios, los problemas y las solicitudes de extracción están destinados a *contribuciones* solo. No están pensados para utilizarse para responder a sus preguntas sobre cómo utilizar Dynamic Media, implementar su proyecto de o resolver problemas técnicos.
+Cualquier idea que tenga para mejorar la documentación de es bienvenida como contribución. Sin embargo, los comentarios, problemas y solicitudes de extracción están destinados únicamente a *contribuciones*. No están pensados para utilizarse para responder a sus preguntas sobre cómo utilizar Dynamic Media, implementar su proyecto de o resolver problemas técnicos.
 
-Cualquier pregunta sobre el uso de Dynamic Media o errores técnicos que pueda tener debe notificarse a través de la [Portal de soporte Enterprise de Experience Cloud](https://experienceleague.adobe.com/es?support-solution=General&support-tab=home#support) o discutido en el [comunidad Experience Manager.](https://experienceleaguecommunities.adobe.com/t5/adobe-experience-manager/ct-p/adobe-experience-manager-community?profile.language=es)
+Cualquier pregunta sobre el uso de Dynamic Media o errores técnicos que pueda tener debe notificarse a través de [Experience Cloud Enterprise Support Portal](https://experienceleague.adobe.com/es?support-solution=General&support-tab=home#support) o analizarse en la [comunidad de Experience Manager](https://experienceleaguecommunities.adobe.com/t5/adobe-experience-manager/ct-p/adobe-experience-manager-community?profile.language=es).
 
-***Las contribuciones a la documentación no sustituyen al Servicio de atención al cliente de Adobe*** y se rechazará cualquier contribución de este tipo que busque respuestas a preguntas relacionadas con la asistencia.
+***Las contribuciones a la documentación no sustituyen al Servicio de atención al cliente de Adobe*** y se rechaza cualquier contribución de este tipo que busque respuestas a preguntas relacionadas con la asistencia.
 
 ### Las contribuciones deben hacer referencia claramente a las páginas de documentación afectadas.
 
-Si crea un problema para sugerir mejoras en la documentación, debe incluir vínculos a las páginas afectadas. Si crea un problema utilizando la variable **Editar esta página** en una página de documentación, el problema se crea automáticamente con un vínculo a la página.
+Si crea un problema para sugerir mejoras en la documentación, debe incluir vínculos a las páginas afectadas. Si crea un problema usando el vínculo **Editar esta página** en una página de documentación, el problema se creará automáticamente con un vínculo a la página.
 
 Este proceso no se aplica a las solicitudes de extracción, ya que las solicitudes de extracción, por su naturaleza, hacen referencia a las páginas afectadas.
 
@@ -65,7 +64,7 @@ Recuerde, los lectores de la documentación son de todo el mundo y no se puede e
 
 #### Siga el Manual de estilo de Microsoft®
 
-[Manual de estilo de Microsoft®](https://learn.microsoft.com/en-us/style-guide/welcome/) es una guía de estilo de documentación disponible libremente que se centra en documentación de software y la documentación de Dynamic Media sigue esta guía siempre que es posible.
+[El Manual de estilo de Microsoft®](https://learn.microsoft.com/en-us/style-guide/welcome/) es una guía de estilo de documentación disponible libremente que se centra en documentación de software y la documentación de Dynamic Media sigue esta guía siempre que es posible.
 
 ### Formato
 
